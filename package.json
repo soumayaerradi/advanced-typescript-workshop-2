@@ -1,0 +1,27 @@
+{
+  "name": "ts-6-modernization-lab",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "step:0": "tsx src/00-start/index.ts",
+    "step:1": "tsx src/01-esm-boundary/index.ts",
+    "step:2": "tsx src/02-temporal/index.ts",
+    "step:3": "tsx src/03-map-upsert/index.ts",
+    "step:4": "tsx src/04-unions/index.ts",
+    "step:5": "tsx src/05-brands-config/index.ts",
+    "all": "npm run step:0 && npm run step:1 && npm run step:2 && npm run step:3 && npm run step:4 && npm run step:5"
+  },
+  "devDependencies": {
+    "@types/node": "^25.4.0",
+    "tsx": "^4.21.0",
+    "typescript": "^6.0.1-rc"
+  },
+  "dependencies": {
+    "@js-temporal/polyfill": "^0.5.0"
+  },
+  "imports": {
+    "#internal/*": "./src/01-esm-boundary/internal/*"
+  }
+}
