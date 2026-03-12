@@ -20,7 +20,9 @@ function logEvent(event: any) {
 }
 
 // ❌ Array index access — could be undefined, no warning
-const jobs = ["render", "compress", "upload"];
+// Typed as any[] to match the loose typing theme of this file.
+// In Module 3 we'll see what noUncheckedIndexedAccess catches on a proper typed array.
+const jobs: any[] = ["render", "compress", "upload"];
 const firstJob = jobs[0];
 console.log("First job:", firstJob.toUpperCase()); // could throw at runtime
 

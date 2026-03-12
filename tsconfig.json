@@ -3,8 +3,12 @@
     "target": "ES2025",
     "module": "NodeNext",
     "moduleResolution": "NodeNext",
-    "lib": ["ES2025", "DOM"],
+    "lib": ["ESNext", "DOM"],
+    "rootDir": "src",
     "outDir": "dist",
+    "paths": {
+      "#internal/*": ["./src/01-esm-boundary/internal/*.ts"]
+    },
     "strict": true,
     "skipLibCheck": true,
     "verbatimModuleSyntax": true,

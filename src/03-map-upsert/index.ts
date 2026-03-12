@@ -74,7 +74,7 @@ console.log("[Map] After  — cache has key:", cacheAfter.has("api/users"));
 
 // getOrInsertComputed — lazy factory, only called when key is missing
 const registry = new Map<string, string[]>();
-const list = registry.getOrInsertComputed("tasks", (_key) => []);
+const list = registry.getOrInsertComputed("tasks", (_key: string) => []);
 list.push("render");
 list.push("compress");
 console.log("[Map] getOrInsertComputed result:", registry.get("tasks"));
